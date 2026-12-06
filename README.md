@@ -1,4 +1,4 @@
-# Mini Katalog Uygulaması
+# Mini Katalog Uygulaması (NovaStore)
 
 Flutter ile geliştirilmiş basit bir ürün katalog uygulaması. Ürünler listelenir, arama ve kategori filtresi yapılabilir, ürün detayı görüntülenebilir ve ürünler sepete eklenebilir. Sepet ve sipariş kısmı demo amaçlıdır, gerçek ödeme yapılmaz.
 
@@ -52,8 +52,8 @@ assets/
    ```
 2. Projeyi klonlayın:
    ```bash
-   git clone https://github.com/KULLANICI_ADI/mini_katalog.git
-   cd mini_katalog
+   git clone https://github.com/s1lagkdmn/mini-katalog.git
+   cd mini-katalog
    ```
 3. Bağımlılıkları yükleyin:
    ```bash
@@ -66,9 +66,13 @@ assets/
 
 ## Ekran Görüntüleri
 
-| Ana Sayfa | Ürün Detayı | Sepet | Boş Sepet |
-|---|---|---|---|
-| ![Ana sayfa](screenshots/home.png) | ![Detay](screenshots/detail.png) | ![Sepet](screenshots/cart.png) | ![Boş sepet](screenshots/cart_empty.png) |
+| Ana Sayfa | Ürün Detayı | Sepet |
+|---|---|---|
+| <img src="screenshots/home.png" width="250"> | <img src="screenshots/detail.png" width="250"> | <img src="screenshots/cart.png" width="250"> |
+
+| Sipariş Onayı | Boş Sepet |
+|---|---|
+| <img src="screenshots/order.png" width="250"> | <img src="screenshots/cart_empty.png" width="250"> |
 
 ## Not
 

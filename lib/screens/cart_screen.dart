@@ -13,7 +13,6 @@ class CartScreen extends StatelessWidget {
   Future<void> _completeOrder(BuildContext context) async {
     final cart = Cart.instance;
     final total = cart.total;
-    cart.clear();
 
     await showDialog<void>(
       context: context,
@@ -43,7 +42,8 @@ class CartScreen extends StatelessWidget {
       },
     );
 
-    // Pencere kapanınca ana sayfaya dönülür
+    // Pencere kapanınca sepet boşaltılır ve ana sayfaya dönülür
+    cart.clear();
     if (context.mounted) {
       Navigator.popUntil(context, (route) => route.isFirst);
     }
