@@ -14,7 +14,7 @@ Flutter ile geliştirilmiş basit bir ürün katalog uygulaması. Ürünler list
 
 ## Kullanılan Flutter Sürümü
 
-Flutter X.X.X (Dart X.X.X)
+Flutter 3.50.2 (Dart 3.14.2)
 
 <!-- `flutter --version` komutunun çıktısını buraya yazın -->
 
