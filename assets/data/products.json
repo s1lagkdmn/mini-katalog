@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Kulaklık",
+    "tagline": "Gün boyu müzik",
+    "category": "Elektronik",
+    "price": 1299.9,
+    "description": "Hafif yapısı ve uzun pil ömrüyle gün boyu rahat kullanım sunar. Kulak içi tasarımı sayesinde spor yaparken de kullanılabilir.",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+    "specs": {
+      "pil": "12 saat",
+      "bağlantı": "Bluetooth",
+      "renk": "3 renk"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Akıllı Saat",
+    "tagline": "Sağlığını takip et",
+    "category": "Elektronik",
+    "price": 2499.0,
+    "description": "Adım, nabız ve uyku takibi yapar. Bildirimleri bileğinden görebilirsin.",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+    "specs": {
+      "ekran": "1.7 inç",
+      "su geçirmez": "5 ATM",
+      "pil": "18 saat"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Akıllı Hoparlör",
+    "tagline": "Küçük ama güçlü",
+    "category": "Elektronik",
+    "price": 899.5,
+    "description": "Kompakt tasarımına rağmen odayı dolduran bir ses sunar. Sesli komutlarla kontrol edilebilir.",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+    "specs": {
+      "boyut": "8.4 cm",
+      "ses": "360 derece",
+      "renk": "4 renk"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Dizüstü Bilgisayar",
+    "tagline": "İnce ve hafif",
+    "category": "Elektronik",
+    "price": 24999.0,
+    "description": "Dönebilen ekranı sayesinde tablet gibi de kullanılabilir. Okul ve iş için uygundur.",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+    "specs": {
+      "ekran": "13.9 inç",
+      "bellek": "16 GB",
+      "depolama": "512 GB"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Tablet",
+    "tagline": "Her yere taşı",
+    "category": "Elektronik",
+    "price": 12499.0,
+    "description": "Küçük boyutu ile çantaya kolayca sığar. Kitap okumak ve video izlemek için idealdir.",
+    "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+    "specs": {
+      "ekran": "8.3 inç",
+      "depolama": "64 GB"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Masa Lambası",
+    "tagline": "Göz yormayan ışık",
+    "category": "Ev",
+    "price": 649.0,
+    "description": "Sade tasarımıyla çalışma masasına ve yatak odasına uyum sağlar.",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+    "specs": {
+      "ışık": "Sıcak beyaz",
+      "güç": "8 W"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Saksı",
+    "tagline": "Bitkilerin için",
+    "category": "Ev",
+    "price": 249.9,
+    "description": "Dekoratif saksı. İç mekan bitkileri için uygundur.",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+    "specs": {
+      "malzeme": "Seramik",
+      "çap": "15 cm"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Kupa",
+    "tagline": "Kahve molası için",
+    "category": "Ev",
+    "price": 149.9,
+    "description": "Dayanıklı yapısıyla günlük kullanım için uygundur.",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+    "specs": {
+      "hacim": "350 ml",
+      "renk": "Siyah"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Sırt Çantası",
+    "tagline": "Günlük kullanım",
+    "category": "Aksesuar",
+    "price": 1099.0,
+    "description": "Suni deri sırt çantası. Hem şık hem kullanışlı.",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+    "specs": {
+      "hacim": "15 L",
+      "renk": "Beyaz"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Güneş Gözlüğü",
+    "tagline": "UV koruma",
+    "category": "Aksesuar",
+    "price": 749.9,
+    "description": "Klasik çerçevesiyle her tarza uyar. Hafif yapısıyla rahat kullanılır.",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+    "specs": {
+      "koruma": "UV400",
+      "çerçeve": "Metal"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Spor Ayakkabı",
+    "tagline": "Rahat adımlar",
+    "category": "Aksesuar",
+    "price": 1899.0,
+    "description": "Hafif tabanı ile gün boyu rahat bir kullanım sunar.",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+    "specs": {
+      "numara": "36-45",
+      "renk": "2 renk"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Kol Saati",
+    "tagline": "Zamansız şıklık",
+    "category": "Aksesuar",
+    "price": 1599.0,
+    "description": "Deri kayışlı klasik kol saati.",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+    "specs": {
+      "kayış": "Deri",
+      "su geçirmez": "3 ATM"
+    }
+  }
+]
